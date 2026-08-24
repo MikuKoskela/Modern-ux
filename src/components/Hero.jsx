@@ -1,13 +1,14 @@
 import { ArrowRight, ChevronDown, PlayIcon, Sparkles } from "lucide-react";
 import { useState, useEffect } from "react";
-import { Prism as SyntaxHighlighter } from "react-syntax-highlighter"
+import { PrismLight as SyntaxHighlighter } from "react-syntax-highlighter"
 import { CodeExamples, FloatingCards } from "../data/CodeExample";
 import { nightOwl } from "react-syntax-highlighter/dist/esm/styles/prism";
 
 export default function Hero() {
     const [mousePosition, setMousePosition] = useState({ x:0, y:0 });
     const [activeTab, setActiveTab] = useState("App.jsx");
-
+    SyntaxHighlighter.registerLanguage('javascript', javascript)
+    
     useEffect(()=>{
         function handleMouseMove(e){
             setMousePosition({ x:e.clientX, y:e.clientY})

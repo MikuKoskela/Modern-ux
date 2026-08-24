@@ -1,6 +1,7 @@
-import {Prism as SyntaxHighlighter} from "react-syntax-highlighter"
+import {PrismLight as SyntaxHighlighter} from "react-syntax-highlighter"
 import { nightOwl } from "react-syntax-highlighter/dist/esm/styles/prism";
 
+SyntaxHighlighter.registerLanguage('javascript', javascript)
 const features = [
 {
     title: "AI Code Completion",

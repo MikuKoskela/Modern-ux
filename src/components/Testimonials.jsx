@@ -41,7 +41,7 @@ export default function Testimonials() {
             {/*Leftiside + Header*/}
             <div className="lg:w-1/2 w-full text-center lg:text-left">
                 <h2 className="text-4xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6">
-                   What developers are saying abut us
+                   What developers are saying about us
                 </h2>
                 <p className="text-gray-400 text-base text-xl sm:text-lg maxz-w-2xl mx-auto">
                     Everything you need to build, test and deploy applications with AI-powered development tools.</p>
