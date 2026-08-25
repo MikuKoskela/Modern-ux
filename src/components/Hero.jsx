@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import { PrismLight as SyntaxHighlighter } from "react-syntax-highlighter"
 import { CodeExamples, FloatingCards } from "../data/CodeExample";
 import { nightOwl } from "react-syntax-highlighter/dist/esm/styles/prism";
+import javascript from "react-syntax-highlighter/dist/esm/languages/prism/javascript";
 
 export default function Hero() {
     const [mousePosition, setMousePosition] = useState({ x:0, y:0 });
@@ -121,7 +122,7 @@ export default function Hero() {
                     {/*Code Content*/ }
                                 <div className="relative overflow-hidden flex-grow">
                                     <SyntaxHighlighter 
-                                    language="javascript" 
+                                    language="javascript"
                                     style={nightOwl}
                                     customStyle={{
                                         margin: 0,
